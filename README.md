@@ -1,4 +1,8 @@
-## Hi there 👋
+## Buenas, aquí Fran.👋
+Desarrollador Web junior (DAW) en Puertollano.
+
+## Stack
+[![My Skills](https://skillicons.dev/icons?i=php,laravel,python,django,javascript,typescript,nodejs,react,vite)](https://skillicons.dev)
 
 <!--
 **fran300801/fran300801** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
