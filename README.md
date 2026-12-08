@@ -7,7 +7,7 @@ Desarrollador Web junior (DAW) en Puertollano.
 ## Proyectos destacados
 - [Piedra, Papel y Tijera en Laravel](https://github.com/fran300801/crud_PPT)
 - [Cristóbal Colón Galáctico en Django](https://github.com/fran300801/Django_Cristobal_Colon_Galactico) (equipo de 2)
-- [Juego Drag and Drop adivinar en JavaScript Vite](https://github.com/fran300801/JuegoSouls)
+- [Juego Drag and Drop adivinar en JavaScript](https://github.com/fran300801/JuegoSouls)
 - [Héroes y Villanos en Python](https://github.com/fran300801/HeroesVillanos)
   
 ## Contacto
