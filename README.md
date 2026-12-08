@@ -11,7 +11,7 @@ Desarrollador Web junior (DAW) en Puertollano.
 - [Héroes y Villanos en Python](https://github.com/fran300801/HeroesVillanos)
   
 ## Contacto
-[LinkedIn](www.linkedin.com/in/francisco-josé-sobrino-palomo-9a779b29b) · franpalomo2001@gmail.com
+[LinkedIn](https://www.linkedin.com/in/francisco-josé-sobrino-palomo-9a779b29b) · franpalomo2001@gmail.com
 
 <!--
 **fran300801/fran300801** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
